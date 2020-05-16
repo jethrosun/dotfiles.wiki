@@ -5,6 +5,10 @@ Welcome to my dotfiles wiki!
 
 ### Tilling window manager
 
+[yabai](https://github.com/koekeishiya/yabai)
+
+[chunkwm](https://github.com/koekeishiya/chunkwm)
+
 ### Status bar
 
 [nibar](https://github.com/kkga/nibar)
