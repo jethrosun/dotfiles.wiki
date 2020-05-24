@@ -19,7 +19,17 @@ Welcome to my dotfiles wiki!
 
 ## Linux (Ubuntu) Setup
 
+### Tilling WM
+Xmonad
+bspwm
 
+#### Issues
+
+https://github.com/baskerville/bspwm/issues/744
+
+https://github.com/baskerville/bspwm/issues/680
+
+https://github.com/baskerville/bspwm/issues/522
 
 ## Editor Setup
 
