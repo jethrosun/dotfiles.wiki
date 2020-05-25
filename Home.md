@@ -9,6 +9,11 @@ Welcome to my dotfiles wiki!
 
 [chunkwm](https://github.com/koekeishiya/chunkwm)
 
+### Keyboard daemon
+
+https://github.com/koekeishiya/skhd/issues/42
+
+
 ### Status bar
 
 [nibar](https://github.com/kkga/nibar)
