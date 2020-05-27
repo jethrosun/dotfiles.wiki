@@ -28,6 +28,10 @@ https://github.com/koekeishiya/skhd/issues/42
 Xmonad
 bspwm
 
+
+https://github.com/nelsonmestevao/dotfiles/blob/master/config/polybar.conf
+
+
 #### Issues
 
 https://github.com/baskerville/bspwm/issues/744
