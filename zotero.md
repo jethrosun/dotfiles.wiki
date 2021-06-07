@@ -1,7 +1,7 @@
 # better bib tex
 https://retorque.re/zotero-better-bibtex/citing/
 
-[auth:lower][shorttitle2_2:prefix,\:][year:prefix,\:]
+`[auth:lower][shorttitle2_2:prefix,\:][year:prefix,\:]`
 
 
 
